@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Claude Code local settings
+.claude/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
